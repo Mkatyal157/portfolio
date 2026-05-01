@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manav Katyal | Full Stack & AI Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=JetBrains+Mono:wght@400;500&display=swap');
+        
+        :root {
+            --bg: #030303;
+            --card-bg: rgba(255, 255, 255, 0.03);
+            --accent: #3b82f6;
+            --accent-glow: rgba(59, 130, 246, 0.3);
+        }
+
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            background-color: var(--bg); 
+            color: #e5e7eb;
+            scroll-behavior: smooth;
+        }
+
+        .mono { font-family: 'JetBrains Mono', monospace; }
+        .glass { background: var(--card-bg); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.08); }
+        .gradient-text { background: linear-gradient(135deg, #60a5fa 0%, #a855f7 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .glow-hover:hover { box-shadow: 0 0 30px var(--accent-glow); border-color: var(--accent); }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0a0a0a; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+    </style>
+</head>
+<body class="selection:bg-blue-500/30">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 glass py-5 px-8 md:px-16 flex justify-between items-center">
+        <div class="text-xl font-extrabold tracking-tighter">M<span class="text-blue-500 underline decoration-2">K</span></div>
+        <div class="hidden md:flex space-x-10 text-[10px] uppercase tracking-[0.2em] font-bold opacity-70">
+            <a href="#experience" class="hover:opacity-100 transition">Experience</a>
+            <a href="#projects" class="hover:opacity-100 transition">Projects</a>
+            <a href="#skills" class="hover:opacity-100 transition">Skills</a>
+            <a href="#chat" class="hover:text-blue-400 transition flex items-center gap-2"><i data-lucide="bot" class="w-3"></i> AI Bot</a>
+        </div>
+        <div class="flex gap-4">
+            <a href="https://github.com/manavkatyal" target="_blank" class="opacity-60 hover:opacity-100 transition"><i data-lucide="github" class="w-5"></i></a>
+            <a href="https://linkedin.com/in/manav-katyal-790456227" target="_blank" class="opacity-60 hover:opacity-100 transition"><i data-lucide="linkedin" class="w-5"></i></a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex flex-col justify-center px-8 md:px-16 max-w-7xl mx-auto pt-20">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass border-blue-500/20 text-[10px] font-bold text-blue-400 mb-8 w-fit">
+            <span class="relative flex h-2 w-2">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+            </span>
+            FULL STACK DEVELOPER @ NEUROINKX
+        </div>
+        <h1 class="text-6xl md:text-[7rem] font-extrabold leading-[0.9] tracking-tighter mb-8">
+            Manav <br/> <span class="gradient-text">Katyal.</span>
+        </h1>
+        <p class="text-gray-400 text-lg md:text-xl max-w-2xl mb-10 leading-relaxed italic">
+            "Architecting 10+ production REST APIs and cloud-native applications with a focus on AI automation and scalability."
+        </p>
+        <div class="flex flex-wrap gap-4">
+            <a href="#projects" class="px-8 py-4 bg-blue-600 rounded-2xl font-bold hover:bg-blue-700 transition-all shadow-xl shadow-blue-600/20">Explore Projects</a>
+            <a href="#experience" class="px-8 py-4 glass rounded-2xl font-bold hover:bg-white/5 transition-all">View Experience</a>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-32 px-8 md:px-16 max-w-7xl mx-auto">
+        <h2 class="text-xs font-bold tracking-[0.5em] text-blue-500 uppercase mb-16">Professional Path</h2>
+        <div class="space-y-24">
+            <!-- NeuroInkX -->
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="md:col-span-1">
+                    <h3 class="text-2xl font-bold">NeuroInkX</h3>
+                    <p class="text-blue-400 font-mono text-sm">Full Stack Developer</p>
+                    <p class="text-gray-500 text-xs mt-2 uppercase">Oct 2024 — Present | Remote</p>
+                </div>
+                <div class="md:col-span-2 space-y-4 text-gray-400 text-sm leading-loose">
+                    <p>• Architected <span class="text-white">10+ production REST APIs</span> (Node.js/Express & Django) with JWT and OAuth 2.0, serving <span class="text-white">5,000+ users</span>.</p>
+                    <p>• Spearheaded AI chatbot/LLM workflows, automating <span class="text-white">35% of queries</span> and boosting ML accuracy by 25%[cite: 1].</p>
+                    <p>• Designed Python ETL pipelines extracting <span class="text-white">500+ templates</span>, slashing manual effort by 70%[cite: 1].</p>
+                    <p>• Streamlined MongoDB queries, cutting latency by 20% via async queues and Redis caching[cite: 1].</p>
+                </div>
+            </div>
+
+            <!-- Ethan's Tech -->
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="md:col-span-1">
+                    <h3 class="text-2xl font-bold">Ethan's Tech</h3>
+                    <p class="text-blue-400 font-mono text-sm">AWS Cloud & DevOps</p>
+                    <p class="text-gray-500 text-xs mt-2 uppercase">Jan 2025 — Jul 2025 | Pune[cite: 1]</p>
+                </div>
+                <div class="md:col-span-2 space-y-4 text-gray-400 text-sm leading-loose">
+                    <p>• Delivered <span class="text-white">5+ cloud-native apps</span> on AWS across 120+ hours of lab work[cite: 1].</p>
+                    <p>• Accelerated infra provisioning by <span class="text-white">60% using Terraform</span> (IaC) and improved reliability via AWS CodePipeline[cite: 1].</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section id="projects" class="py-32 px-8 md:px-16 bg-[#060606]">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-xs font-bold tracking-[0.5em] text-blue-500 uppercase mb-16 text-center">Selected Engineering[cite: 1]</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- Project 1 -->
+                <div class="md:col-span-2 glass p-10 rounded-[3rem] glow-hover transition-all">
+                    <div class="flex justify-between items-start mb-8">
+                        <i data-lucide="box" class="w-10 h-10 text-blue-500"></i>
+                        <div class="text-right">
+                            <span class="text-[10px] font-bold text-gray-500 uppercase tracking-widest">Active Users: 1,000+[cite: 1]</span>
+                        </div>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-4">AI-Powered 3D T-Shirt Design[cite: 1]</h3>
+                    <ul class="text-gray-400 text-sm space-y-2 mb-8">
+                        <li>• Launched prompt-driven AI chatbot generating 3D mockups via image models[cite: 1].</li>
+                        <li>• Optimized generation pipeline with async queues for <span class="text-blue-400">35% speed gain</span>[cite: 1].</li>
+                        <li>• Scaled ML model loading architecture, cutting inference failures by 20%[cite: 1].</li>
+                    </ul>
+                    <div class="flex gap-2">
+                        <span class="px-4 py-1 rounded-full bg-white/5 text-[10px] font-bold">NODE.JS</span>
+                        <span class="px-4 py-1 rounded-full bg-white/5 text-[10px] font-bold">PYTHON</span>
+                        <span class="px-4 py-1 rounded-full bg-white/5 text-[10px] font-bold">MONGODB</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="glass p-10 rounded-[3rem] glow-hover transition-all bg-gradient-to-br from-white/[0.02] to-transparent">
+                    <i data-lucide="shopping-cart" class="w-10 h-10 text-purple-500 mb-8"></i>
+                    <h3 class="text-2xl font-bold mb-4">E-Commerce Platform[cite: 1]</h3>
+                    <p class="text-gray-400 text-sm mb-8 leading-relaxed">Full-featured platform with payment integration, Dockerized for environment consistency[cite: 1].</p>
+                    <div class="space-y-1">
+                        <div class="w-full bg-white/5 h-1 rounded-full overflow-hidden">
+                            <div class="bg-purple-500 w-full h-full"></div>
+                        </div>
+                        <span class="text-[10px] text-gray-500 font-bold">DEPLOYED ON AWS EC2/S3[cite: 1]</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="md:col-span-3 glass p-10 rounded-[3rem] glow-hover transition-all flex flex-col md:flex-row gap-12 items-center">
+                    <div class="flex-1">
+                        <i data-lucide="cpu" class="w-10 h-10 text-green-500 mb-8"></i>
+                        <h3 class="text-3xl font-bold mb-4">Automated ETL Engine[cite: 1]</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">Engineered modular pipeline scraping 500+ templates. Accelerated extraction throughput by <span class="text-green-400">40% via batched async processing</span>[cite: 1].</p>
+                        <div class="flex gap-2">
+                            <span class="px-4 py-1 rounded-full bg-green-500/10 text-green-400 text-[10px] font-bold">SELENIUM</span>
+                            <span class="px-4 py-1 rounded-full bg-green-500/10 text-green-400 text-[10px] font-bold">BEAUTIFULSOUP</span>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/3 glass bg-white/5 p-6 rounded-2xl">
+                        <div class="text-center">
+                            <div class="text-4xl font-extrabold text-white mb-1">70%</div>
+                            <div class="text-[10px] text-gray-500 uppercase font-bold tracking-widest">Manual Effort Saved[cite: 1]</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Certs Section -->
+    <section id="skills" class="py-32 px-8 md:px-16 max-w-7xl mx-auto grid md:grid-cols-2 gap-20">
+        <div>
+            <h2 class="text-xs font-bold tracking-[0.5em] text-blue-500 uppercase mb-12">Technical Skills[cite: 1]</h2>
+            <div class="grid grid-cols-2 gap-8 text-sm">
+                <div>
+                    <h4 class="font-bold mb-4 text-white uppercase text-[10px] tracking-widest">Languages</h4>
+                    <p class="text-gray-400 leading-loose">Python, JavaScript (Node.js), SQL, C/C++[cite: 1]</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-white uppercase text-[10px] tracking-widest">Cloud/DevOps</h4>
+                    <p class="text-gray-400 leading-loose">AWS (EC2, S3, Lambda), Docker, Terraform, CI/CD[cite: 1]</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-white uppercase text-[10px] tracking-widest">Databases</h4>
+                    <p class="text-gray-400 leading-loose">MongoDB, PostgreSQL, Redis[cite: 1]</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-white uppercase text-[10px] tracking-widest">Frameworks</h4>
+                    <p class="text-gray-400 leading-loose">Django, Flask, React, Node.js, Express[cite: 1]</p>
+                </div>
+            </div>
+        </div>
+        <div>
+            <h2 class="text-xs font-bold tracking-[0.5em] text-purple-500 uppercase mb-12">Certifications[cite: 1]</h2>
+            <div class="space-y-4">
+                <div class="p-4 glass rounded-xl flex items-center gap-4">
+                    <i data-lucide="award" class="text-yellow-500"></i>
+                    <div>
+                        <div class="font-bold text-sm">AWS Solutions Architect — Associate[cite: 1]</div>
+                        <div class="text-[10px] text-gray-500 uppercase">Amazon Web Services</div>
+                    </div>
+                </div>
+                <div class="p-4 glass rounded-xl flex items-center gap-4">
+                    <i data-lucide="award" class="text-purple-500"></i>
+                    <div>
+                        <div class="font-bold text-sm">Advanced Cloud Computing & DevOps[cite: 1]</div>
+                        <div class="text-[10px] text-gray-500 uppercase">IIT Guwahati (2025)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership / Extra -->
+    <section class="py-32 px-8 md:px-16 glass">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-16">
+            <div class="flex-1">
+                <h2 class="text-2xl font-bold mb-4 italic italic">Leadership & Culture[cite: 1]</h2>
+                <p class="text-gray-400 text-sm leading-relaxed mb-8">Directed a 287-member team for E-Summit 2024, managing 40+ speakers and 5,000+ attendees[cite: 1].</p>
+                <div class="flex items-center gap-4 text-blue-400 font-bold text-xs uppercase tracking-widest">
+                    <i data-lucide="users"></i> E-SUMMIT 2024 DIRECTOR[cite: 1]
+                </div>
+            </div>
+            <div class="flex-1">
+                <h2 class="text-2xl font-bold mb-4 italic">Bhangra Coach[cite: 1]</h2>
+                <p class="text-gray-400 text-sm leading-relaxed mb-8">Guided teams to 3 consecutive 1st-place finishes in inter-college competitions at SSAVIRSA[cite: 1].</p>
+                <div class="flex items-center gap-4 text-purple-400 font-bold text-xs uppercase tracking-widest">
+                    <i data-lucide="music"></i> 3X CHAMPION COACH[cite: 1]
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Chat Section -->
+    <section id="chat" class="py-32 px-8 md:px-16 max-w-4xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-extrabold mb-4 tracking-tighter">Chat with my Resume[cite: 1]</h2>
+            <p class="text-gray-500 text-sm uppercase tracking-widest">Ask me about my tech stack or NeuroInkX role[cite: 1].</p>
+        </div>
+        <div class="glass rounded-[2.5rem] overflow-hidden border border-white/5 shadow-2xl">
+            <div id="chat-window" class="h-[400px] overflow-y-auto p-10 space-y-4 flex flex-col scrollbar-hide">
+                <div class="bg-white/5 p-5 rounded-2xl rounded-tl-none max-w-[85%] text-xs leading-loose border border-white/5">
+                    Hi! I'm Manav's AI Twin. I can tell you about his 6.66 GPA at Thapar Institute, his AWS SAA-C03 certification, or his Bhangra coaching success[cite: 1].
+                </div>
+            </div>
+            <div class="p-8 bg-white/5 border-t border-white/5 flex gap-4">
+                <input type="text" id="chat-input" placeholder="What did he do at NeuroInkX?" class="flex-1 bg-black/50 border border-white/10 rounded-2xl px-6 py-4 text-xs focus:outline-none focus:border-blue-500 transition">
+                <button onclick="handleSend()" class="bg-blue-600 p-4 rounded-2xl hover:bg-blue-700 transition shadow-lg shadow-blue-600/20">
+                    <i data-lucide="send" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 border-t border-white/5 text-center">
+        <div class="text-xs text-gray-600 tracking-[0.6em] uppercase mb-4">Manav Katyal &bull; 2026</div>
+        <div class="flex justify-center gap-6 opacity-40">
+            <a href="mailto:manavkatyal786@gmail.com"><i data-lucide="mail" class="w-4"></i></a>
+            <a href="https://github.com/manavkatyal"><i data-lucide="github" class="w-4"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        const chatWindow = document.getElementById('chat-window');
+        const chatInput = document.getElementById('chat-input');
+
+        function handleSend() {
+            const query = chatInput.value.trim();
+            if (!query) return;
+
+            chatWindow.innerHTML += `<div class="self-end bg-blue-600/20 p-5 rounded-2xl rounded-tr-none max-w-[85%] text-xs border border-blue-500/20">${query}</div>`;
+            chatInput.value = '';
+
+            let response = "That's a great question! Manav is an expert in Full Stack Development and AI[cite: 1]. Would you like to see his projects?";
+            const q = query.toLowerCase();
+
+            if (q.includes('neuro') || q.includes('role')) response = "At NeuroInkX, Manav architected 10+ REST APIs, automated 35% of queries via LLMs, and optimized MongoDB latency by 20%[cite: 1].";
+            if (q.includes('aws') || q.includes('cloud')) response = "He is an AWS Solutions Architect — Associate. He's built cloud-native apps with EC2, S3, RDS, Lambda, and VPC[cite: 1].";
+            if (q.includes('thapar') || q.includes('education')) response = "Manav is a B.E. Computer Science graduate from Thapar Institute (2021-2025) with a 6.66 GPA[cite: 1].";
+            if (q.includes('bhangra')) response = "He served as a Bhangra Coach at SSAVIRSA, leading teams to 3 consecutive 1st-place finishes[cite: 1].";
+            if (q.includes('skill')) response = "His core tech includes Python, Node.js, Django, React, AWS, Docker, Terraform, and MongoDB[cite: 1].";
+
+            setTimeout(() => {
+                chatWindow.innerHTML += `<div class="bg-white/5 p-5 rounded-2xl rounded-tl-none max-w-[85%] text-xs leading-loose border border-white/5">${response}</div>`;
+                chatWindow.scrollTop = chatWindow.scrollHeight;
+            }, 600);
+        }
+        chatInput.addEventListener("keypress", (e) => { if(e.key === "Enter") handleSend(); });
+    </script>
+</body>
+</html>
